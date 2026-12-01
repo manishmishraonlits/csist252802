@@ -1,0 +1,5 @@
+VB has three types of block of code to carry out a particular task.
+
+Sub-procedure		-	Does not return a value
+Function-procedure	-	Always returns a value
+Event-procedure		-	Is a sub-procedure which is tied to an event
