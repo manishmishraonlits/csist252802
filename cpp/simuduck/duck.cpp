@@ -1,5 +1,7 @@
 #include <iostream>
 
+#define SQ(N) N*N
+
 namespace simuduck
 {
     class Duck
@@ -7,7 +9,7 @@ namespace simuduck
     public:
         void quack();
         void swim();
-        void display();
+        void display() {}
     };
 
     void Duck::quack()
